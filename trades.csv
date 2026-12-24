@@ -1,0 +1,4 @@
+symbol,side,price,quantity,fee
+BTC-USDT,buy,95000.0,0.1,0.5
+BTC-USDT,sell,80000.0,0.5,2.0
+ETH-USDT,buy,3500.0,1.0,0.4
